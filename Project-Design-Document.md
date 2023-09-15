@@ -1,7 +1,7 @@
 # Motivation
 
-## Problem We Are Solving
-The primary problem we are solving is the pervasive issue of loneliness and isolation among elderly individuals, international students, and freelancers who struggle to find companionship and assistance for their daily activities. Traditional companion services can be expensive and not always readily available. Our motivation is to create an accessible and cost-effective solution that connects those in need with companions who are willing to help, thereby improving the quality of life for our target audience.
+## Problem we are solving
+The primary problem we are addressing is the widespread issue of loneliness and isolation among elderly individuals and those who struggle to find companionship and assistance for their daily activities. Traditional companion services can be expensive and not always readily available. Our motivation is to create an accessible and cost-effective solution that connects those in need with companions who are willing to help, thereby improving the quality of life for our target audience.
 
 # Requirements
 
