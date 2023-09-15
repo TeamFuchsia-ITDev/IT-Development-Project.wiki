@@ -1,7 +1,7 @@
 # WHAT are we developing?
 
 ## a. Goal of the Product
-We are developing a "Support Network" app, a platform that connects individuals seeking companionship and assistance with those willing to provide help for their daily activities. The goal is to enhance the quality of life for elderly individuals and those facing challenges when completing tasks alone by offering an additional option for connection and support.
+We are developing something akin to a "Support Network" app, a platform that connects individuals seeking companionship and assistance with those who are willing and able to provide help for their daily activities. The goal is to enhance the quality of life for elderly and other individuals who may face challenges when completing tasks alone by offering an additional option for connection and support.
 
 ## b. Users of the Product
 The primary users of the product include elderly individuals who are in need of companionship or assistance, while freelancers are provided with the opportunity to offer their services and assist these individuals.
