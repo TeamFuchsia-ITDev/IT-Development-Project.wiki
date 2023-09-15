@@ -13,7 +13,25 @@ The product aims to solve the problem of loneliness and isolation among elderly 
 We have researched the market for similar apps and documented their features. Some existing competition includes companion matching apps that offer various features such as activity-based matching, background checks, and fee options.
 
 ## e. Assumptions
-Our assumptions include the belief that there is a demand for companionship services, that users are willing to pay for such services, and that diverse age, gender, and background matches are acceptable.
+- **Demand for Companionship Services:** We assume that there is a demand for companionship services among our target users, including elderly individuals and those seeking assistance.
+
+- **Willingness to Pay:** We assume that users are willing to pay for these services, reflecting their value and convenience.
+
+- **Diverse Matches:** We assume that users find diverse age, gender, and background matches acceptable, fostering inclusivity within our platform.
+
+- **Technological Assumptions:** In addition to the above, we have technological assumptions, which encompass:
+
+  - **Stable Internet Connectivity:** We assume that users have access to stable internet connectivity to use our platform effectively.
+  
+  - **Device Compatibility:** We assume that users possess compatible devices (smartphones, tablets, computers) to access and use our app.
+  
+  - **Data Privacy and Security:** We assume that our platform maintains robust data privacy and security measures to protect user information.
+  
+  - **User-Friendly Interface:** We assume that our app's user interface is intuitive and user-friendly, making it accessible to a wide audience.
+  
+  - **Scalability:** We assume that our technological infrastructure is scalable to accommodate potential growth in user numbers.
+
+These assumptions guide our development and business strategies.
 
 # WHY is this project created?
 
