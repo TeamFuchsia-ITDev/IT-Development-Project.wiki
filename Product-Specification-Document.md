@@ -1,13 +1,13 @@
 # WHAT are we developing?
 
 ## a. Goal of the Product
-We are developing something akin to a "Support Network" app, a platform that connects individuals seeking companionship and assistance with those who are willing and able to provide help for their daily activities. The goal is to enhance the quality of life for elderly and other individuals who may face challenges when completing tasks alone by offering an additional option for connection and support.
+We are developing a "Support Network" app, a platform that connects individuals seeking companionship and assistance with those willing to provide help for their daily activities. The goal is to enhance the quality of life for elderly individuals and those facing challenges when completing tasks alone by offering an additional option for connection and support.
 
 ## b. Users of the Product
 The primary users of the product include elderly individuals who are in need of companionship or assistance, while freelancers are provided with the opportunity to offer their services and assist these individuals.
 
 ## c. Problem Overview
-The product aims to solve the problem of loneliness and isolation among elderly and lonely individuals who struggle to find companionship and assistance for daily activities. Traditional companion services can be expensive and not always readily available. This app provides a cost-effective solution to connect those in need with willing companions.
+The product aims to solve the problem of loneliness and isolation among elderly and individuals who struggle to find companionship and assistance for daily activities. Traditional companion services can be expensive and not always readily available. This app provides a cost-effective solution to connect those in need with willing companions.
 
 ## d. Market Research
 We have researched the market for similar apps and documented their features. Some existing competition includes companion matching apps that offer various features such as activity-based matching, background checks, and fee options.
@@ -36,15 +36,15 @@ These assumptions guide our development and business strategies.
 # WHY is this project created?
 
 ## Impact
-The project aims to have a positive impact on the lives of our target audience, including elderly individuals, international students, and freelancers, by providing them with companionship, assistance, and opportunities for socialization.
+The project aims to have a positive impact on the lives of our target audience, including elderly individuals and individuals facing loneliness, by providing them with companionship, assistance, and opportunities for socialization.
 
 ## Target Audience
-Our target audience consists of individuals who are in need of companionship, assistance with daily activities, or socialization, including elderly people, international students, and freelancers.
+Our target audience consists of individuals who are in need of companionship, assistance with daily activities, or socialization, including elderly people and those facing loneliness.
 
 # WHO uses the product and needs to be involved?
 
 ## Primary Users
-The primary users of the product are those seeking companionship and assistance. This includes elderly individuals, international students, and freelancers.
+The primary users of the product are those seeking companionship and assistance, including elderly individuals and freelancers.
 
 ## Dependencies
 To ensure the success of the project, involvement from users, designers, developers, and testers is crucial. Collaboration and feedback from primary users will be essential throughout the development process.
