@@ -44,10 +44,10 @@ Our target audience consists of individuals who are in need of companionship, as
 # WHO uses the product and needs to be involved?
 
 ## Primary Users
-The primary users of the product are those seeking companionship and assistance, including elderly individuals and freelancers.
+The primary users of our product are those seeking companionship and assistance, including elderly individuals and freelancers.
 
 ## Dependencies
-To ensure the success of the project, involvement from users, designers, developers, and testers is crucial. Collaboration and feedback from primary users will be essential throughout the development process.
+Given that this project is being developed by just the two of us as part of our class project, our primary dependencies involve our own contributions. Close collaboration and communication between us as developers will be essential to ensure the success of our project. We will also seek frequent feedback from potential users and rely on guidance from our course instructor to guide our development process.
 
 # HOW it works?
 
