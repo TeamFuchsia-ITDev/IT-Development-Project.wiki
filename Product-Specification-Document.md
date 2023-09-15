@@ -1,4 +1,4 @@
-# **What** are we developing?
+# WHAT are we developing?
 
 ## a. Goal of the Product
 We are developing the "Companion-for-hire" app, a platform that connects individuals in need of companionship and assistance for daily activities with companions who are willing and able to help. The goal is to improve the quality of life for elderly and other individuals who may have difficulty completing tasks alone by providing an additional option for connection and support.
@@ -15,7 +15,7 @@ We have researched the market for similar apps and documented their features. So
 ## e. Assumptions
 Our assumptions include the belief that there is a demand for companionship services, that users are willing to pay for such services, and that diverse age, gender, and background matches are acceptable.
 
-# **Why** is this project created?
+# WHY is this project created?
 
 ## Impact
 The project aims to have a positive impact on the lives of our target audience, including elderly individuals, international students, and freelancers, by providing them with companionship, assistance, and opportunities for socialization.
@@ -23,7 +23,7 @@ The project aims to have a positive impact on the lives of our target audience, 
 ## Target Audience
 Our target audience consists of individuals who are in need of companionship, assistance with daily activities, or socialization, including elderly people, international students, and freelancers.
 
-# **Who** uses the product and needs to be involved?
+# WHO uses the product and needs to be involved?
 
 ## Primary Users
 The primary users of the product are those seeking companionship and assistance. This includes elderly individuals, international students, and freelancers.
@@ -31,7 +31,7 @@ The primary users of the product are those seeking companionship and assistance.
 ## Dependencies
 To ensure the success of the project, involvement from users, designers, developers, and testers is crucial. Collaboration and feedback from primary users will be essential throughout the development process.
 
-# **How** it works?
+# HOW it works?
 
 ## Features
 The app will offer features such as activity-based matching, background checks, payment options, and diverse companion matches. Users can create profiles, browse companions, and request assistance for various activities.
