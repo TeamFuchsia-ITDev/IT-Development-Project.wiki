@@ -52,9 +52,7 @@ During the design phase, we considered various alternatives, including different
 # Project Plan
 
 ## Sources Needed
-- Development resources, including software engineers and UI/UX designers.
-- Marketing and user acquisition resources.
-- Financial resources for app development and operational costs.
+- Development resources, including software engineers proficient in Next.js, Typescript, MongoDB, Prisma, and NextAuth.
 
 ## Duration
-The development timeline for the first release is estimated to be approximately six months. This includes design, development, testing, and deployment phases. Future releases will depend on user feedback and market conditions.
+The development timeline for the first release is estimated to be approximately three months. This includes design, development, testing, and deployment phases. Future releases will depend on user feedback and market conditions.
