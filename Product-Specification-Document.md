@@ -1,7 +1,7 @@
 # WHAT are we developing?
 
 ## a. Goal of the Product
-We are developing the "Companion-for-hire" app, a platform that connects individuals in need of companionship and assistance for daily activities with companions who are willing and able to help. The goal is to improve the quality of life for elderly and other individuals who may have difficulty completing tasks alone by providing an additional option for connection and support.
+We are developing something akin to a "Support Network" app, a platform that connects individuals seeking companionship and assistance with those who are willing and able to provide help for their daily activities. The goal is to enhance the quality of life for elderly and other individuals who may face challenges when completing tasks alone by offering an additional option for connection and support.
 
 ## b. Users of the Product
 The primary users of the product include elderly individuals, international students, freelancers, and anyone seeking companionship or assistance with various activities.
