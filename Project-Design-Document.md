@@ -53,11 +53,11 @@ During the design phase, we considered various alternatives, including different
 
 Our technical stack for the development of the Companion-for-hire app includes the following technologies
 
--Frontend Framework: Next.js | Tailwind CSS
--Programming Language: Typescript
--Database: MongoDB
--ORM (Object-Relational Mapping): Prisma
--Authentication: NextAuth
+* Frontend Framework: Next.js | Tailwind CSS
+* Programming Language: Typescript
+* Database: MongoDB
+* ORM (Object-Relational Mapping): Prisma
+* Authentication: NextAuth
 
 # Project Plan
 
