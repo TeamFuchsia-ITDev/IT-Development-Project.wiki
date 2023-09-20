@@ -49,6 +49,16 @@ During the design phase, we considered various alternatives, including different
 - The effectiveness of background checks and user safety measures may need to be continuously monitored and adapted.
 - Competition from existing companion matching apps could impact our app's market penetration.
 
+#Technical Stack
+
+Our technical stack for the development of the Companion-for-hire app includes the following technologies
+
+-Frontend Framework: Next.js | Tailwind CSS
+-Programming Language: Typescript
+-Database: MongoDB
+-ORM (Object-Relational Mapping): Prisma
+-Authentication: NextAuth
+
 # Project Plan
 
 ## Sources Needed
