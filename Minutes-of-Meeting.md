@@ -77,20 +77,20 @@
 ## September 21, 2023
 
 **Location:** VCC Library  
-**Attendees:**
+**Attendees:**  
 - Joseph Angelo Guerra
 - Michael Chua
 
 ### Agenda:
-1. Discussion on Design
-2. Distribution of tasks
+1. Design Discussion
+2. Task Assignment
 3. Additional Points
 
 ### Minutes:
 
-#### 1. Discussion on Pages:
-- Discussed the designs to be created for the project.
-- Finished Designed Pages
+#### 1. Design Discussion:
+- Discussed the designs required for our project.
+- **Completed Designs:**
   - Login page
   - Signup page
   - Profile creation page
@@ -98,25 +98,35 @@
   - Post request page
   - My requests page
   - My jobs page
-- This are designed for both mobile and desktop other page designs are to be decided along the week.
+- *Note: These designs are for both mobile and desktop. We'll decide on other page designs later.*
 
-#### 2. Distribution of tasks:
-- We have already planned out all the features that we will be adding, we talk over who will do certain features and 
+#### 2. Task Assignment:
+- Outlined the features to be added and discussed who will work on each feature.
+- Michael Chua will lead the design work on Figma and initiate coding for the initial pages with Joseph Angelo Guerra providing regular input.
+- **Progress on backend:**
+  - Authentication and authorization are nearly complete.
+  - Remaining tasks include finalizing validations and ensuring data is correctly passed to sessions.
 
 #### 3. Additional Points:
-- Opened the floor for additional points to be discussed.
-- [Any additional points discussed during the meeting can be added here. For example:]
-  - Discussed which version will be done first either Mobile or Desktop.
-  - Discussed certain features that we will be adding through out the course and also what will be added to the future. 
+- Discussed the order of development (Mobile or Desktop first).
+- Explored additional features to be added over time.
 
 ### Action Items:
-- [List any specific action items and assign responsible parties. For example:]
-  - Michael Chua to start coding the landing page for and do more research on SASS.
-  - Joseph Angelo Guerra to research more about CRUD implementation for NextJS by next meeting.
+- Michael Chua:
+  - Start coding the landing page and conduct further research on SASS.
+  - **What's Next:** Continue design and coding tasks, collaborate closely with Joseph Angelo Guerra for input.
+
+- Joseph Angelo Guerra:
+  - Research Next.js 13 router handlers.
+  - Implement the redirection of new users to the profile creation page if necessary.
+  - **What's Next:** Complete the router handlers research and work on CRUD APIs for the main application.
+
+### Summary:
+- **Michael Chua:** Started coding the landing page, focused on SASS research, and will continue design and coding tasks with input from Joseph Angelo Guerra.
+- **Joseph Angelo Guerra:** Researching Next.js 13 router handlers, working on user redirection logic, and next steps involve completing router handlers research and developing CRUD APIs for the application.
 
 ### Next Meeting:
-- The next meeting is scheduled for September 28, 2023 at 4:00 PM.
+- Scheduled for September 28, 2023, at 4:00 PM.
 
 ### Adjournment:
-- The meeting was adjourned at 5:05 PM.
-
+- The meeting adjourned at 5:05 PM.
