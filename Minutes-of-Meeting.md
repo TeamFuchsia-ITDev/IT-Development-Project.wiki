@@ -72,7 +72,7 @@
 ### Adjournment:
 - The meeting was adjourned at 5:00 PM.
 
-
+---
 
 ## September 21, 2023
 
