@@ -1,7 +1,7 @@
 # Meeting Minutes
 
 - [September 14, 2023](#september-14-2023)
-- [Meeting Date 2](#meeting-date-2)
+- [September 21, 2023](#september-21-2023)
 - [Meeting Date 3](#meeting-date-3)
 - [Meeting Date 4](#meeting-date-4)
 
@@ -71,3 +71,52 @@
 
 ### Adjournment:
 - The meeting was adjourned at 5:00 PM.
+
+
+
+## September 21, 2023
+
+**Location:** VCC Library  
+**Attendees:**
+- Joseph Angelo Guerra
+- Michael Chua
+
+### Agenda:
+1. Discussion on Design
+2. Distribution of tasks
+3. Additional Points
+
+### Minutes:
+
+#### 1. Discussion on Pages:
+- Discussed the designs to be created for the project.
+- Finished Designed Pages
+  - Login page
+  - Signup page
+  - Profile creation page
+  - Landing page
+  - Post request page
+  - My requests page
+  - My jobs page
+- This are designed for both mobile and desktop other page designs are to be decided along the week.
+
+#### 2. Distribution of tasks:
+- We have already planned out all the features that we will be adding, we talk over who will do certain features and 
+
+#### 3. Additional Points:
+- Opened the floor for additional points to be discussed.
+- [Any additional points discussed during the meeting can be added here. For example:]
+  - Discussed which version will be done first either Mobile or Desktop.
+  - Discussed certain features that we will be adding through out the course and also what will be added to the future. 
+
+### Action Items:
+- [List any specific action items and assign responsible parties. For example:]
+  - Michael Chua to start coding the landing page for and do more research on SASS.
+  - Joseph Angelo Guerra to research more about CRUD implementation for NextJS by next meeting.
+
+### Next Meeting:
+- The next meeting is scheduled for September 28, 2023 at 4:00 PM.
+
+### Adjournment:
+- The meeting was adjourned at 5:05 PM.
+
