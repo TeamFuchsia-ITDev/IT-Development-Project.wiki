@@ -24,7 +24,8 @@ In future releases, we aim to enable the following scenarios:
 
 # Design Choices
 
-## WireFrames Desktop and Mobile View (other pages are to be designed along the project creation)
+## WireFrames Desktop and Mobile View 
+- other pages are to be designed along the project creation
 
 ![Desktop View](https://github.com/TeamFuchsia-ITDev/IT-Development-Project/blob/39626ec39c4d386b8ec7ba308763b41f5c1e9067/Wireframes/Desktop.png)
 
