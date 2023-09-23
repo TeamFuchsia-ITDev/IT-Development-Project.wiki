@@ -33,14 +33,14 @@ During the design phase, we considered various alternatives, including different
 # Open Questions
 
 ## Topics Needing Clarification
-- The pricing model for companion services.
-- The specific criteria for background checks and user safety.
-- The exact methods for verifying user identities.
+- Define the essential fields and data requirements for the application.
+- Determine the exact flow of user interactions within the platform.
+- Identify where and how to integrate optional scenarios considering our project timeline.
 
 ## Topics Needing a Decision
-- The choice of messaging and communication tools within the app.
-- The strategy for marketing and user acquisition.
-- The approach to addressing user feedback and concerns.
+- Finalize the list of required fields and data for the application, improving our development process significantly.
+- Define the precise user flow to ensure a seamless user experience.
+- Make decisions about integrating optional scenarios based on available time and project priorities.
 
 # Project Risks
 
