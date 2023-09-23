@@ -91,10 +91,9 @@ Our technical stack for the development of the Companion-for-hire app includes t
 - Joseph Angelo Guerra: Back-end Development, Database Design, Integration of Optional Features.
 - Michael Chua: Front-end Development, UI/UX Design.
 
-This adjusted plan ensures that all project tasks, including final testing, documentation, and presentation, are completed by December 9, 2023, aligning with your class end date. Please review and adjust further as needed to meet your specific project requirements.
-
-## Sources Needed
-- Development resources, including software engineers proficient in Next.js, Typescript, MongoDB, Prisma, and NextAuth.
+## Resources Needed
+- Proficiency in Next.js, Typescript, MongoDB, Prisma, and NextAuth.
 
 ## Duration
-The development timeline for the first release is estimated to be approximately three months. This includes design, development, testing, and deployment phases. Future releases will depend on user feedback and market conditions.
+The development timeline for the first release, ending with the project presentation, is estimated to be approximately three months, aligning with our class end date on December 9, 2023. This includes design, development, testing, and deployment phases. Future releases will depend on user feedback and market conditions, with optional features like enhanced location services (potentially using Mapbox) considered for implementation based on project progress and priorities.
+
