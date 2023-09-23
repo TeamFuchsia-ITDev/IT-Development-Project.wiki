@@ -9,7 +9,7 @@ The primary problem we are addressing is the widespread issue of loneliness and 
 In the first release of our Companion-for-hire app, we plan to deliver the following key requirements:
 
 1. **Authentication and Authorization:** Implement user registration, login, and profile creation for both companions and requesters.
-2. Profile Creation for each user
+2. **Profile Creation** for each user
 2. **Activity-Based Matching:** Enable requesters to filter and choose companions who have applied to their posted requests, and allow companions to filter requests based on specific categories or keywords in the task's short description.
 3. **User-Friendly Interface:** Create a user-friendly and intuitive interface for a seamless user experience.
 
@@ -78,19 +78,20 @@ Our technical stack for the development of the Companion-for-hire app includes t
 | Database Schema Design               | Joseph Angelo Guerra | 3 days   | 09/18/2023 |
 | Front-end Wireframing                | Michael Chua         | 4 days   | 09/19/2023 |
 | Back-end API Design                  | Joseph Angelo Guerra | 4 days   | 09/22/2023 |
-| Front-end Development (Login, Signup)| Michael Chua         | 10 days  | 09/30/2023 |
+| Front-end Development (All Pages)    | Michael Chua         | 10 days  | 09/30/2023 |
 | Back-end Development (Authentication)| Joseph Angelo Guerra | 8 days   | 10/05/2023 |
-| MVP Testing and Bug Fixing           | Both                 | 5 days   | 10/10/2023 |
+| Validations, Testing, Bug Fixing     | Both                 | 5 days   | 10/10/2023 |
 | **Milestone 2: MVP Deployment**      |                      |          |            |
-| Deployment to Hosting Environment    | Joseph Angelo Guerra | 3 days   | 10/13/2023 |
-| User Testing and Feedback Collection | Both                 | 7 days   | 10/20/2023 |
+| Backend API for CRUD functionality   | Joseph Angelo Guerra | 7 days   | 10/17/2023 |
+| Frontend, Data Fetching and Logic    | Michael Chua         | 3 days   | 10/20/2023 |
 | Bug Fixing and Improvements          | Both                 | 7 days   | 10/27/2023 |
 | **Milestone 3: Optional Features**   |                      |          |            |
 | Enhanced Location Services           | Joseph Angelo Guerra | 10 days  | 11/06/2023 |
 | Integration of Rating System         | Both                 | 8 days   | 11/14/2023 |
 | Background Check Implementation      | Joseph Angelo Guerra | 12 days  | 11/28/2023 |
 | **Final Testing and Documentation**  |                      |          |            |
-| Final Testing and Bug Fixing         | Both                 | 10 days  | 12/05/2023 |
+| Final Testing and Bug Fixing         | Both                 | 7 days   | 12/02/2023 |
+| Project Deployment and Testing       | Both                 | 3 days   | 12/05/2023 |
 | Documentation and Report Writing     | Both                 | 3 days   | 12/08/2023 |
 | **Project Presentation**             |                      |          |            |
 | Presentation and Submission          | Both                 | 1 day    | 12/09/2023 |
