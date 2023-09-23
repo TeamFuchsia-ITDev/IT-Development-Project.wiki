@@ -71,30 +71,32 @@ Our technical stack for the development of the Companion-for-hire app includes t
 
 ## Project Timeline: September 9, 2023, to December 9, 2023
 
-| Task                                 | Assigned to          | Estimate | Due Date   |
-|--------------------------------------|----------------------|----------|------------|
-| **Milestone 1: MVP Development**     |                      |          |            |
-| Requirement Analysis                 | Joseph Angelo Guerra | 5 days   | 09/15/2023 |
-| Database Schema Design               | Joseph Angelo Guerra | 3 days   | 09/18/2023 |
-| Front-end Wireframing                | Michael Chua         | 4 days   | 09/19/2023 |
-| Back-end API Design                  | Joseph Angelo Guerra | 4 days   | 09/22/2023 |
-| Front-end Development (All Pages)    | Michael Chua         | 10 days  | 09/30/2023 |
-| Back-end Development (Authentication)| Joseph Angelo Guerra | 8 days   | 10/05/2023 |
-| Validations, Testing, Bug Fixing     | Both                 | 5 days   | 10/10/2023 |
-| **Milestone 2: MVP Deployment**      |                      |          |            |
-| Backend API for CRUD functionality   | Joseph Angelo Guerra | 7 days   | 10/17/2023 |
-| Frontend, Data Fetching and Logic    | Michael Chua         | 3 days   | 10/20/2023 |
-| Bug Fixing and Improvements          | Both                 | 7 days   | 10/27/2023 |
-| **Milestone 3: Optional Features**   |                      |          |            |
-| Enhanced Location Services           | Joseph Angelo Guerra | 10 days  | 11/06/2023 |
-| Integration of Rating System         | Both                 | 8 days   | 11/14/2023 |
-| Background Check Implementation      | Joseph Angelo Guerra | 12 days  | 11/28/2023 |
-| **Final Testing and Documentation**  |                      |          |            |
-| Final Testing and Bug Fixing         | Both                 | 7 days   | 12/02/2023 |
-| Project Deployment and Testing       | Both                 | 3 days   | 12/05/2023 |
-| Documentation and Report Writing     | Both                 | 3 days   | 12/08/2023 |
-| **Project Presentation**             |                      |          |            |
-| Presentation and Submission          | Both                 | 1 day    | 12/09/2023 |
+| Feature                                 | Task                                 | Assigned to          | Estimate | Start Date | Due Date   |
+|-----------------------------------------|--------------------------------------|----------------------|----------|------------|------------|
+|                                         | **Milestone 1: MVP Development**     |                      |          |            |            |
+|                                         | Requirement Analysis                 | Joseph Angelo Guerra | 5 days   | 09/10/2023 | 09/14/2023 |
+|                                         | Database Schema Design               | Joseph Angelo Guerra | 3 days   | 09/15/2023 | 09/17/2023 |
+|                                         | Front-end Wireframing                | Michael Chua         | 4 days   | 09/18/2023 | 09/21/2023 |
+|                                         | Back-end API Design                  | Joseph Angelo Guerra | 4 days   | 09/22/2023 | 09/25/2023 |
+|                                         | Front-end Development (All Pages)    | Michael Chua         | 10 days  | 09/26/2023 | 10/07/2023 |
+|                                         | Back-end Development (Authentication)| Joseph Angelo Guerra | 8 days   | 10/08/2023 | 10/15/2023 |
+|                                         | Validations, Testing, Bug Fixing     | Both                 | 5 days   | 10/16/2023 | 10/20/2023 |
+|                                         | **Milestone 2: MVP Deployment**      |                      |          |            |            |
+|                                         | Backend API for CRUD functionality   | Joseph Angelo Guerra | 7 days   | 10/21/2023 | 10/27/2023 |
+|                                         | Frontend, Data Fetching and Logic    | Michael Chua         | 3 days   | 10/28/2023 | 10/30/2023 |
+|                                         | Bug Fixing and Improvements          | Both                 | 5 days   | 10/31/2023 | 11/04/2023 |
+|                                         | **Milestone 3: Optional Features**   |                      |          |            |            |
+|                                         | Enhanced Location Services           | Joseph Angelo Guerra | 7 days  | 11/05/2023 | 11/12/2023 |
+|                                         | Integration of Rating System         | Both                 | 6 days   | 11/13/2023 | 11/18/2023 |
+|                                         | Background Check Implementation      | Joseph Angelo Guerra | 7 days   | 11/19/2023 | 11/26/2023 |
+|                                         | **Final Testing and Documentation**  |                      |          |            |            |
+|                                         | Final Testing and Bug Fixing         | Both                 | 4 days   | 11/27/2023 | 12/01/2023 |
+|                                         | Project Deployment and Testing       | Both                 | 2 days   | 12/02/2023 | 12/03/2023 |
+|                                         | Documentation and Report Writing     | Both                 | 2 days   | 12/04/2023 | 12/05/2023 |
+|                                         | **Project Presentation**             |                      |          |            |            |
+|                                         | Presentation and Submission          | Both                 | 4 days    | 12/06/2023 | 12/09/2023 |
+
+**Total Project Duration:** 91 days
 
 **Assigned Roles:**
 - Joseph Angelo Guerra: Back-end Development, Database Design, Integration of Optional Features.
