@@ -57,10 +57,44 @@ Our technical stack for the development of the Companion-for-hire app includes t
 - ORM (Object-Relational Mapping): Prisma
 - Authentication: NextAuth
 
+---
 
+## Project Plan - Companion-for-hire Platform
 
+### Project Timeline: September 9, 2023, to December 9, 2023
 
-# Project Plan
+| Task                                 | Assigned to          | Estimate | Due Date   |
+|--------------------------------------|----------------------|----------|------------|
+| **Milestone 1: MVP Development**     |                      |          |            |
+| Requirement Analysis                 | Joseph Angelo Guerra | 5 days   | 09/15/2023 |
+| Database Schema Design               | Joseph Angelo Guerra | 3 days   | 09/18/2023 |
+| Front-end Wireframing                | Michael Chua         | 4 days   | 09/19/2023 |
+| Back-end API Design                  | Joseph Angelo Guerra | 4 days   | 09/22/2023 |
+| Front-end Development (Login, Signup)| Michael Chua         | 10 days  | 09/30/2023 |
+| Back-end Development (Authentication)| Joseph Angelo Guerra | 8 days   | 10/05/2023 |
+| MVP Testing and Bug Fixing           | Both                 | 5 days   | 10/10/2023 |
+| **Milestone 2: MVP Deployment**      |                      |          |            |
+| Deployment to Hosting Environment    | Joseph Angelo Guerra | 3 days   | 10/13/2023 |
+| User Testing and Feedback Collection | Both                 | 7 days   | 10/20/2023 |
+| Bug Fixing and Improvements          | Both                 | 7 days   | 10/27/2023 |
+| **Milestone 3: Additional Features** |                      |          |            |
+| Front-end Design for Future Scenarios| Michael Chua         | 10 days  | 11/10/2023 |
+| Back-end Development (Messaging)     | Joseph Angelo Guerra | 12 days  | 11/22/2023 |
+| Integration of Rating System         | Both                 | 8 days   | 11/30/2023 |
+| Enhanced Location Services           | Joseph Angelo Guerra | 10 days  | 12/10/2023 |
+| **Final Testing and Documentation**  |                      |          |            |
+| Final Testing and Bug Fixing         | Both                 | 10 days  | 12/20/2023 |
+| Documentation and Report Writing     | Both                 | 10 days  | 12/30/2023 |
+| **Project Completion**               |                      |          |            |
+| Presentation and Submission          | Both                 | 3 days   | 01/03/2024 |
+
+*Note: Tasks in the "Additional Features" milestone can be adjusted based on project progress and priorities.*
+
+### Assigned Roles:
+- Joseph Angelo Guerra: Back-end Development, Database Design, Integration of Additional Features.
+- Michael Chua: Front-end Development, UI/UX Design, Front-end Design for Future Scenarios.
+
+This plan outlines the tasks and assignments for the development of the Companion-for-hire platform, considering the project's timeframe and the division of work between front-end and back-end tasks. Please adjust the tasks and timelines as needed based on your project's specific requirements and progress.
 
 ## Sources Needed
 - Development resources, including software engineers proficient in Next.js, Typescript, MongoDB, Prisma, and NextAuth.
