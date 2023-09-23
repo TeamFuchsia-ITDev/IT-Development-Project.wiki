@@ -9,6 +9,7 @@ The primary problem we are addressing is the widespread issue of loneliness and 
 In the first release of our Companion-for-hire app, we plan to deliver the following key requirements:
 
 1. **Authentication and Authorization:** Implement user registration, login, and profile creation for both companions and requesters.
+2. Profile Creation for each user
 2. **Activity-Based Matching:** Enable requesters to filter and choose companions who have applied to their posted requests, and allow companions to filter requests based on specific categories or keywords in the task's short description.
 3. **User-Friendly Interface:** Create a user-friendly and intuitive interface for a seamless user experience.
 
