@@ -24,11 +24,11 @@ In future releases, we aim to enable the following scenarios:
 
 # Design Choices
 
-## WireFrame
+## WireFrames Desktop and Mobile View (other pages are to be designed along the project creation)
 
 ![Desktop View](https://github.com/TeamFuchsia-ITDev/IT-Development-Project/blob/62b001a6221b72d6f34a14dfa1157e5c16ff13fe/Wireframes/DesktopView.png)
 
-![Mobile View(https://github.com/TeamFuchsia-ITDev/IT-Development-Project/blob/62b001a6221b72d6f34a14dfa1157e5c16ff13fe/Wireframes/MobileView.png)
+![Mobile View](https://github.com/TeamFuchsia-ITDev/IT-Development-Project/blob/62b001a6221b72d6f34a14dfa1157e5c16ff13fe/Wireframes/MobileView.png)
 
 ## Current Design
 The current design of the app focuses on a user-friendly and straightforward interface. It includes user authentication, activity-based matching, and a user-friendly interface. The design prioritizes ease of use for both companions and requesters, ensuring a seamless experience.
