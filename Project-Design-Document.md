@@ -8,24 +8,24 @@ The primary problem we are addressing is the widespread issue of loneliness and 
 ## First Release Requirements
 In the first release of our Companion-for-hire app, we plan to deliver the following key requirements:
 
-1. User registration and profile creation.
-2. Activity-based matching of companions and requesters.
-3. Background checks for companion safety.
-4. Payment options for companions.
-5. A user-friendly and intuitive interface.
+1. **Authentication and Authorization:** Implement user registration, login, and profile creation for both companions and requesters.
+2. **Activity-Based Matching:** Enable requesters to filter and choose companions who have applied to their posted requests, and allow companions to filter requests based on specific categories or keywords in the task's short description.
+3. **User-Friendly Interface:** Create a user-friendly and intuitive interface for a seamless user experience.
 
 ## Future Scenarios
 In future releases, we aim to enable the following scenarios:
 
-1. Enhanced location-based services for accurate companionship matching.
-2. Integration of a rating and review system to ensure the quality of companions.
-3. Real-time messaging and communication between users.
-4. Expansion to include a wider range of activities and services.
+1. **Enhanced Location-Based Services:** Improve location-based matching accuracy.
+2. **Rating and Review System:** Integrate a system for users to rate and review companions to maintain service quality.
+3. **Real-Time Messaging:** Enable real-time messaging and communication between companions and requesters.
+4. **Expansion to Wider Activities:** Expand the range of activities and services offered on the platform.
+5. **Integrated Background Checks:** Enhance security with integrated background checks.
+6. **Payment Options Enhancement:** Add more integrated payment options or services.
 
 # Design Choices
 
 ## Current Design
-The current design of the app focuses on a user-friendly and straightforward interface. It includes profile creation, activity-based matching, background checks, and payment options. The design prioritizes ease of use for both companions and requesters, ensuring a seamless experience.
+The current design of the app focuses on a user-friendly and straightforward interface. It includes user authentication, activity-based matching, and a user-friendly interface. The design prioritizes ease of use for both companions and requesters, ensuring a seamless experience.
 
 ## Alternative Designs
 During the design phase, we considered various alternatives, including different user interface layouts and payment models. However, we ultimately chose a design that emphasizes simplicity and accessibility for a wide range of users.
@@ -46,17 +46,17 @@ During the design phase, we considered various alternatives, including different
 
 ## Areas of Uncertainty
 - Market acceptance and user adoption rates are uncertain, as the success of the app relies on users' willingness to use the platform.
-- The effectiveness of background checks and user safety measures may need to be continuously monitored and adapted.
 - Competition from existing companion matching apps could impact our app's market penetration.
 
 # Technical Stack
 
-Our technical stack for the development of the Companion-for-hire app includes the following technologies
+Our technical stack for the development of the Companion-for-hire app includes the following technologies:
 - Frontend Framework: Next.js | Tailwind CSS
 - Programming Language: Typescript
 - Database: MongoDB
 - ORM (Object-Relational Mapping): Prisma
 - Authentication: NextAuth
+
 
 
 
