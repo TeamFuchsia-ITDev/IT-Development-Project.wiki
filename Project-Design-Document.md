@@ -77,20 +77,19 @@ Our technical stack for the development of the Companion-for-hire app includes t
 | Deployment to Hosting Environment    | Joseph Angelo Guerra | 3 days   | 10/13/2023 |
 | User Testing and Feedback Collection | Both                 | 7 days   | 10/20/2023 |
 | Bug Fixing and Improvements          | Both                 | 7 days   | 10/27/2023 |
-| **Milestone 3: Additional Features** |                      |          |            |
-| Front-end Design for Future Scenarios| Michael Chua         | 10 days  | 11/10/2023 |
-| Back-end Development (Messaging)     | Joseph Angelo Guerra | 12 days  | 11/22/2023 |
-| Integration of Rating System         | Both                 | 8 days   | 11/30/2023 |
-| Enhanced Location Services           | Joseph Angelo Guerra | 10 days  | 12/09/2023 |
+| **Milestone 3: Optional Features**   |                      |          |            |
+| Enhanced Location Services           | Joseph Angelo Guerra | 10 days  | 11/06/2023 |
+| Integration of Rating System         | Both                 | 8 days   | 11/14/2023 |
+| Background Check Implementation      | Joseph Angelo Guerra | 12 days  | 11/28/2023 |
 | **Final Testing and Documentation**  |                      |          |            |
-| Final Testing and Bug Fixing         | Both                 | 10 days  | 12/09/2023 |
-| Documentation and Report Writing     | Both                 | 10 days  | 12/09/2023 |
-| **Project Completion**               |                      |          |            |
-| Presentation and Submission          | Both                 | 3 days   | 12/12/2023 |
+| Final Testing and Bug Fixing         | Both                 | 10 days  | 12/05/2023 |
+| Documentation and Report Writing     | Both                 | 3 days   | 12/08/2023 |
+| **Project Presentation**             |                      |          |            |
+| Presentation and Submission          | Both                 | 1 day    | 12/09/2023 |
 
 **Assigned Roles:**
-- Joseph Angelo Guerra: Back-end Development, Database Design, Integration of Additional Features.
-- Michael Chua: Front-end Development, UI/UX Design, Front-end Design for Future Scenarios.
+- Joseph Angelo Guerra: Back-end Development, Database Design, Integration of Optional Features.
+- Michael Chua: Front-end Development, UI/UX Design.
 
 This adjusted plan ensures that all project tasks, including final testing, documentation, and presentation, are completed by December 9, 2023, aligning with your class end date. Please review and adjust further as needed to meet your specific project requirements.
 
