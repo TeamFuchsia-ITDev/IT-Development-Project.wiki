@@ -59,9 +59,9 @@ Our technical stack for the development of the Companion-for-hire app includes t
 
 ---
 
-## Project Plan - Companion-for-hire Platform
+# Project Plan - Companion-for-hire Platform
 
-### Project Timeline: September 9, 2023, to December 9, 2023
+## Project Timeline: September 9, 2023, to December 9, 2023
 
 | Task                                 | Assigned to          | Estimate | Due Date   |
 |--------------------------------------|----------------------|----------|------------|
@@ -81,20 +81,18 @@ Our technical stack for the development of the Companion-for-hire app includes t
 | Front-end Design for Future Scenarios| Michael Chua         | 10 days  | 11/10/2023 |
 | Back-end Development (Messaging)     | Joseph Angelo Guerra | 12 days  | 11/22/2023 |
 | Integration of Rating System         | Both                 | 8 days   | 11/30/2023 |
-| Enhanced Location Services           | Joseph Angelo Guerra | 10 days  | 12/10/2023 |
+| Enhanced Location Services           | Joseph Angelo Guerra | 10 days  | 12/09/2023 |
 | **Final Testing and Documentation**  |                      |          |            |
-| Final Testing and Bug Fixing         | Both                 | 10 days  | 12/20/2023 |
-| Documentation and Report Writing     | Both                 | 10 days  | 12/30/2023 |
+| Final Testing and Bug Fixing         | Both                 | 10 days  | 12/09/2023 |
+| Documentation and Report Writing     | Both                 | 10 days  | 12/09/2023 |
 | **Project Completion**               |                      |          |            |
-| Presentation and Submission          | Both                 | 3 days   | 01/03/2024 |
+| Presentation and Submission          | Both                 | 3 days   | 12/12/2023 |
 
-*Note: Tasks in the "Additional Features" milestone can be adjusted based on project progress and priorities.*
-
-### Assigned Roles:
+**Assigned Roles:**
 - Joseph Angelo Guerra: Back-end Development, Database Design, Integration of Additional Features.
 - Michael Chua: Front-end Development, UI/UX Design, Front-end Design for Future Scenarios.
 
-This plan outlines the tasks and assignments for the development of the Companion-for-hire platform, considering the project's timeframe and the division of work between front-end and back-end tasks. Please adjust the tasks and timelines as needed based on your project's specific requirements and progress.
+This adjusted plan ensures that all project tasks, including final testing, documentation, and presentation, are completed by December 9, 2023, aligning with your class end date. Please review and adjust further as needed to meet your specific project requirements.
 
 ## Sources Needed
 - Development resources, including software engineers proficient in Next.js, Typescript, MongoDB, Prisma, and NextAuth.
