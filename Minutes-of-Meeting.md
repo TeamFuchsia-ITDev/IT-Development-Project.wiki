@@ -2,7 +2,7 @@
 
 - [September 14, 2023](#september-14-2023)
 - [September 21, 2023](#september-21-2023)
-- [September 21, 2023](#september-28-2023)
+- [September 28, 2023](#september-28-2023)
 - [Meeting Date 4](#meeting-date-4)
 
 ---
