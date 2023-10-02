@@ -136,6 +136,7 @@
 ## September 28, 2023
 
 **Location:** Discord
+
 **Attendees:**  
 - Joseph Angelo Guerra
 - Michael Chua
