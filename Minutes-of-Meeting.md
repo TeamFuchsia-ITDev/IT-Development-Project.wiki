@@ -2,7 +2,7 @@
 
 - [September 14, 2023](#september-14-2023)
 - [September 21, 2023](#september-21-2023)
-- [Meeting Date 3](#meeting-date-3)
+- [September 21, 2023](#september-28-2023)
 - [Meeting Date 4](#meeting-date-4)
 
 ---
@@ -130,3 +130,62 @@
 
 ### Adjournment:
 - The meeting adjourned at 5:05 PM.
+
+---
+
+## September 28, 2023
+
+**Location:** Via Discord
+**Attendees:**  
+- Joseph Angelo Guerra
+- Michael Chua
+
+### Agenda:
+1. Updates
+2. Next Steps
+3. Blockers
+
+### Minutes:
+
+#### 1. Updates:
+- **Joseph Angelo Guerra's Updates:**
+  - Enhanced authentication and authorization mechanisms for the project.
+  - Updated the schema to accommodate changes in the address field for the profile, adapting it to Mapbox.
+  - Fixed bugs and added error checks and guards for a better user experience.
+  - Implemented loading for profile creation to provide feedback to users.
+  - Added the ability to select and save a profile picture using Cloudinary, limiting one image per user.
+  - Successfully integrated the Post Request API into the project.
+  - Improved the overall functionality of post request features.
+  - Started work on implementing search and filter capabilities.
+  - Discussed and planned the approach for handling search functionality.
+
+- **Michael Chua's Updates:**
+  -[Fill this up]
+
+#### 2. Next Steps:
+- **Joseph Angelo Guerra's Next Steps:**
+  - Work on Edit Profile code 
+  - Continue working on implementing search and filter capabilities.
+  - Work on the API routes
+- **Michael Chua's Next Steps:**
+  -[Fill this up]
+- **Both:**
+- Further discussions and finalization of the approach for handling search functionality.
+
+#### 3. Blockers:
+- **Joseph Angelo Guerra's Blockers:**
+  - Blocker 1: Determining the best approach for implementing search considering multiple options, while prioritizing the user's perspective.
+  - Blocker 2: Upcoming family events that may limit study and coding time.
+
+- **Michael Chua's Blockers:**
+  - [Fill this up]
+
+### Summary:
+- Joseph Angelo Guerra provided updates on authentication, authorization, profile creation, Post Request API, and the start of search and filter capabilities.
+- The team will continue working on planned tasks and address blockers as needed.
+
+### Next Meeting:
+- Scheduled for October 5, 2023, between 1:00 PM to 5:00 PM.
+
+### Adjournment:
+- The meeting adjourned at 11:30 pm.
