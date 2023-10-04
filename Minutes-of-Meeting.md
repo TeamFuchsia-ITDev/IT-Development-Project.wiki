@@ -161,7 +161,12 @@
   - Discussed and planned the approach for handling search functionality.
 
 - **Michael Chua's Updates:**
-  -[Fill this up]
+  - Fixed and designed some pages.
+  - started Coding Log in and Sign up page
+  - Fixed bugs and discussed further flow of the website.
+  - Finalize fields for post request
+  - started coding register profile 
+  - finish card design for post request Card
 
 #### 2. Next Steps:
 - **Joseph Angelo Guerra's Next Steps:**
@@ -169,7 +174,8 @@
   - Continue working on implementing search and filter capabilities.
   - Work on the API routes
 - **Michael Chua's Next Steps:**
-  -[Fill this up]
+  - if done with sign up , sign in and create profile start coding dashboard and other pages
+  - work on logic for the Requester and Companion Button 
 - **Both:**
 - Further discussions and finalization of the approach for handling search functionality.
 
@@ -179,7 +185,7 @@
   - Blocker 2: Upcoming family events that may limit study and coding time.
 
 - **Michael Chua's Blockers:**
-  - [Fill this up]
+  - None at the moment 
 
 ### Summary:
 - Joseph Angelo Guerra provided updates on authentication, authorization, profile creation, Post Request API, and the start of search and filter capabilities.
