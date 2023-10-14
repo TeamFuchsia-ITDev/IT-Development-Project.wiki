@@ -3,7 +3,7 @@
 - [September 14, 2023](#september-14-2023)
 - [September 21, 2023](#september-21-2023)
 - [September 28, 2023](#september-28-2023)
-- [Meeting Date 4](#meeting-date-4)
+- [October 12, 2023](#september-28-2023)
 
 ---
 
@@ -196,3 +196,91 @@
 
 ### Adjournment:
 - The meeting adjourned at 11:30 pm.
+
+---
+
+# Meeting Minutes - October 12, 2023
+
+**Location:** Discord
+
+**Attendees:**  
+- Joseph Angelo Guerra
+- Michael Chua
+
+## Agenda
+1. Updates
+2. Next Steps
+3. Blockers
+
+## Minutes
+
+### 1. Updates
+
+#### Joseph Angelo Guerra's Updates
+  - Fixed error handling for register, login, and profile creation.
+  - Fixed displaying of success, error, and loading toasts for login, register, and profile creation.
+  - Fixed Card, Request Card, Homepage.
+  - Added POST and GET for user requests.
+  - Updated schema, organized code a little bit better to avoid a lot of clutter.
+  - Added data fetching for request.
+  - Added a lot of logic for showing and hiding forms such as applications form and some card options.
+  - Added Search and Filter functionality.
+  - Added application to request functionality.
+  - Added API for post application.
+  - Added dynamic drop-down for City category on the homepage.
+  - Added map template.
+
+#### Michael Chua's Updates
+- To be filled up
+- To be filled up
+- To be filled up
+
+### 2. Next Steps
+
+#### Joseph Angelo Guerra's Next Steps
+- Work on complete edit request page
+- Create edit request API
+- work on the rest of my request page filtering for all request status
+
+#### Michael Chua's Next Steps
+- To be filled up
+- To be filled up
+- To be filled up
+
+### 3. Blockers
+
+#### Joseph Angelo Guerra's Blockers
+- Nothing major this week
+
+#### Michael Chua's Blockers
+- To be filled up
+
+## Summary
+
+In the meeting held on October 12, 2023, Joseph Angelo Guerra reported significant progress in the project:
+
+- He addressed error handling for register, login, and profile creation, ensuring a smoother user experience.
+- Joseph improved the presentation of success, error, and loading messages in login, registration, and profile creation.
+- Work on the Card, Request Card, and Homepage sections resulted in enhancements to these features.
+- Added POST and GET functionalities for user requests, improving data interactions.
+- He organized the project's schema for better code management, reducing clutter.
+- Implemented data fetching for requests and introduced logic for displaying and hiding various forms and card options.
+- Added search and filter capabilities, enriching the user experience.
+- The application to request functionality and the addition of an API for post applications were notable achievements.
+- Joseph also introduced a dynamic map template that displays routes dynamically based on startLocation and endLocation, along with directions for navigation.
+
+On the other hand, Michael Chua's updates are yet to be filled in.
+
+There are no major blockers for Joseph Angelo Guerra this week. However, Michael Chua's blockers are pending information.
+
+The team is committed to ongoing work on their respective tasks and addressing any issues that may arise. The next meeting is scheduled for October 19, 2023, between 1:00 PM to 11:00 PM.
+
+- The team will continue working on planned tasks and address blockers as needed.
+
+## Next Meeting
+
+Scheduled for October 19, 2023, between 1:00 PM to 11:00 PM.
+
+## Adjournment
+The meeting adjourned at 11:30 pm.
+
