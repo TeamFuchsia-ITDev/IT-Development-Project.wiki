@@ -3,7 +3,7 @@
 - [September 14, 2023](#september-14-2023)
 - [September 21, 2023](#september-21-2023)
 - [September 28, 2023](#september-28-2023)
-- [October 12, 2023](#september-28-2023)
+- [October 12, 2023](#october-12-2023)
 
 ---
 
