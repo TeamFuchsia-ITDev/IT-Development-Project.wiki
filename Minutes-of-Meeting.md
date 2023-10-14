@@ -199,7 +199,7 @@
 
 ---
 
-# Meeting Minutes - October 12, 2023
+## October 12, 2023
 
 **Location:** Discord
 
