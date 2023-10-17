@@ -231,10 +231,13 @@
   - Added map template.
 
 #### Michael Chua's Updates
-- To be filled up
-- To be filled up
-- To be filled up
-
+  - Fixed the initial design for cards and homepage
+  - Added API for delete request created by the user
+  - fetch data for the request cards 
+  - Added pop up for application form 
+  - Work on navbar design and help determining path of the user by underline design
+  - added profile pop up for signing out 
+  - fixed some issues regarding stretch images on profile and on cards
 ### 2. Next Steps
 
 #### Joseph Angelo Guerra's Next Steps
@@ -243,9 +246,9 @@
 - work on the rest of my request page filtering for all request status
 
 #### Michael Chua's Next Steps
-- To be filled up
-- To be filled up
-- To be filled up
+- Think of design for the profile page 
+- help implement edit request API
+- Start coding the Landing page of the WebApp
 
 ### 3. Blockers
 
@@ -253,7 +256,7 @@
 - Nothing major this week
 
 #### Michael Chua's Blockers
-- To be filled up
+- Nothing major me and my partner have been doing well
 
 ## Summary
 
@@ -269,9 +272,16 @@ In the meeting held on October 12, 2023, Joseph Angelo Guerra reported significa
 - The application to request functionality and the addition of an API for post applications were notable achievements.
 - Joseph also introduced a dynamic map template that displays routes dynamically based on startLocation and endLocation, along with directions for navigation.
 
-On the other hand, Michael Chua's updates are yet to be filled in.
+On the other hand, Michael Chua's updates are.
 
-There are no major blockers for Joseph Angelo Guerra this week. However, Michael Chua's blockers are pending information.
+- He made the interface for all the pages 
+- improved cards seen by either requester and companion
+- helped on implementing delete request API and fetching data to the request card
+- used usePathname for navbar for the user to make them determine which page they are on
+- Finished setting up the post request page and form.
+- implemented a pop up for the apply form.
+
+There are no major blockers for Joseph Angelo Guerra this week. also, Michael Chua's blockers are none this week also.
 
 The team is committed to ongoing work on their respective tasks and addressing any issues that may arise. The next meeting is scheduled for October 19, 2023, between 1:00 PM to 11:00 PM.
 
