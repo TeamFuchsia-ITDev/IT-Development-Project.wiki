@@ -4,6 +4,7 @@
 - [September 21, 2023](#september-21-2023)
 - [September 28, 2023](#september-28-2023)
 - [October 12, 2023](#october-12-2023)
+- [October 19, 2023](#october-19-2023)
 
 ---
 
@@ -290,6 +291,83 @@ The team is committed to ongoing work on their respective tasks and addressing a
 ## Next Meeting
 
 Scheduled for October 19, 2023, between 1:00 PM to 11:00 PM.
+
+## Adjournment
+The meeting adjourned at 11:30 pm.
+
+---
+
+## October 19, 2023
+
+**Location:** Discord
+
+**Attendees:**  
+- Joseph Angelo Guerra
+- Michael Chua
+
+## Agenda
+1. Updates
+2. Next Steps
+3. Blockers
+
+## Minutes
+
+### 1. Updates
+
+#### Joseph Angelo Guerra's Updates
+##### FrontEnd: 
+  - Enhanced Input Validation: Adjusted the input field for creating a specific request to accept only positive floating-point numbers.
+  - Request Card Features: Implemented features to display the number of applications for a request and indicate if there are no applications for a 
+    particular request.
+  - Dynamic Age Calculator: Added a dynamic age calculator based on the age of a companion or requester.
+  - Companion Card Improvements: Enhanced the companion card to accept application properties.
+  - Dynamic Display: Implemented dynamic display of companion cards based on user requests.
+  - Request Details: Added the ability to display request details on the applicants' page for an improved user experience.
+  - Create Request Page: Improved data handling for the number of companions needed for a request.
+
+##### BackEnd: 
+  - Enabled the use of the backend API to accept companion applications.
+  - Updated request card options based on the request's status.
+  - Added the ability to view currently accepted applicants for a request.
+  - Implemented the ability to see the number of companions needed and the requester/companion mode on the dashboard.
+  - Created an applications API that filters applications by requestID, designed for displaying applications for specific requests.
+  - Modified the Post applications API to allow only one application per user for a specific request and to block invalid input amounts.
+  - Edited the application model schema to include compCity and compImage.
+  - Updated the Post applications API to include compCity and compImage during application creation.
+  - Created a dynamic request route using the [id] API.
+  - Developed an interface for CompanionCard.
+  - Updated the RequestProps interface.
+  - Created a Patch Applications API to enable the acceptance of companion applications and dynamic updates of the request status when conditions are 
+    met.
+  - Updated the behavior of canceling requests; data is no longer deleted for historical reference.
+  - Enhanced the Accept Application API logic to update the status of other applicants who weren't chosen for the request.
+
+
+#### Michael Chua's Updates
+  - To be filled up
+
+### 2. Next Steps
+
+#### Joseph Angelo Guerra's Next Steps
+- Finish websocket functionality to properly update current user location
+- Work on companion data to be displayed
+- Work on how rating and review will be implemented
+
+#### Michael Chua's Next Steps
+- to be filled up
+
+### 3. Blockers
+
+#### Joseph Angelo Guerra's Blockers
+- Trying to figure out how to properly use web socket for map and chat functionality
+#### Michael Chua's Blockers
+- Nothing major me and my partner have been doing well
+
+## Summary
+
+## Next Meeting
+
+Scheduled for October 26, 2023, between 1:00 PM to 11:00 PM.
 
 ## Adjournment
 The meeting adjourned at 11:30 pm.
