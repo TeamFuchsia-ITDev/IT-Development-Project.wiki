@@ -361,9 +361,38 @@ The meeting adjourned at 11:30 pm.
 #### Joseph Angelo Guerra's Blockers
 - Trying to figure out how to properly use web socket for map and chat functionality
 #### Michael Chua's Blockers
-- Nothing major me and my partner have been doing well
+- to be filled up
 
 ## Summary
+
+### Joseph Angelo Guerra's Updates
+#### FrontEnd:
+
+- Improved input validation.
+- Enhanced request card features.
+- Added dynamic age calculator.
+- Streamlined companion card functionality.
+- Improved user request display.
+- Enhanced request details.
+
+#### BackEnd:
+
+- Enabled companion application handling.
+- Streamlined request card options.
+- Added applicant visibility.
+- Implemented dynamic companion count.
+- Enhanced application filtering.
+- Improved request data management.
+- Enhanced API and data handling.
+- Streamlined request cancellation.
+- Improved application acceptance logic.
+
+
+### Michael Chua's Updates
+- to be filled up.
+
+**Next Meeting:** Scheduled for October 26, 2023, between 1:00 PM to 11:00 PM.
+
 
 ## Next Meeting
 
