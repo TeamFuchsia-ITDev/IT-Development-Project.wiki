@@ -5,6 +5,7 @@
 - [September 28, 2023](#september-28-2023)
 - [October 12, 2023](#october-12-2023)
 - [October 19, 2023](#october-19-2023)
+- [October 26, 2023](#october-26-2023)
 
 ---
 
@@ -397,6 +398,76 @@ The meeting adjourned at 11:30 pm.
 ## Next Meeting
 
 Scheduled for October 26, 2023, between 1:00 PM to 11:00 PM.
+
+## Adjournment
+The meeting adjourned at 11:30 pm.
+
+---
+
+## October 26, 2023
+
+**Location:** Discord
+
+**Attendees:**  
+- Joseph Angelo Guerra
+- Michael Chua
+
+## Agenda
+1. Updates
+2. Next Steps
+3. Blockers
+
+## Minutes
+
+### 1. Updates
+
+#### Joseph Angelo Guerra's Updates
+##### FrontEnd:
+- Enhanced search functionality to adapt to the active tab, providing a more intuitive user experience.
+- Streamlined the code for the dashboard page, improving code maintainability and readability.
+- Implemented a mode provider context for maintaining the user's mode selection across different pages and tabs, ensuring a consistent experience.
+- Resolved issues with the navbar mode toggle, ensuring it functions as expected.
+- Modularized the application form within the dashboard page, enhancing code organization and cleanliness.
+- Added a feature that allows users to view profile pictures by clicking on them in user cards.
+  
+##### BackEnd: 
+- Established an applications API for retrieving all applications, improving data access capabilities.
+
+
+#### Michael Chua's Updates
+  - To be filled up
+
+### 2. Next Steps
+
+#### Joseph Angelo Guerra's Next Steps
+- Finish the other tabs for the companion
+- Check the whole project again from start to finish, add necessary validations.
+
+#### Michael Chua's Next Steps
+- to be filled up
+
+### 3. Blockers
+
+#### Joseph Angelo Guerra's Blockers
+- Encountered hydration error which is caused by the top level mode provider context
+#### Michael Chua's Blockers
+- to be filled up
+
+## Summary
+
+### Joseph Angelo Guerra's Updates
+- Basically for this week's update, it's a lot of frontend functionality and bug fixing
+
+
+### Michael Chua's Updates
+- to be filled up.
+
+**Next Meeting:** Scheduled for October 26, 2023, between 1:00 PM to 11:00 PM.
+
+
+## Next Meeting
+
+Scheduled for November 2, 2023, between 1:00 PM to 11:00 PM.
 
 ## Adjournment
 The meeting adjourned at 11:30 pm.
