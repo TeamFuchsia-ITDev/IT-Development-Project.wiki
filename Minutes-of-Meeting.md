@@ -345,7 +345,17 @@ The meeting adjourned at 11:30 pm.
 
 
 #### Michael Chua's Updates
-  - To be filled up
+
+  - Created necessary forms for both comapnion and requester
+  - adjusted some issues regarding cards 
+  - enhance the dashboard page of the user both companion and requester
+  - fixed some issues regarding some buttons 
+  - Updated necessary props i have encountered (for example ApplicationCardFormProps)
+  - Displayed number of the companion needed on the card to each request 
+  - Added the ability to view currently accepted applicants for a request
+  - Companion Card Improvements: Enhanced the companion card to accept application properties
+  - Request Card Improvements: Enhance and adjusted some UI to make it more understandable.
+
 
 ### 2. Next Steps
 
@@ -355,7 +365,9 @@ The meeting adjourned at 11:30 pm.
 - Work on how rating and review will be implemented
 
 #### Michael Chua's Next Steps
-- to be filled up
+- debug and find issues regarding user experience and user flow
+- start working on dashboard page to make it more cleaner 
+- start creating profile page
 
 ### 3. Blockers
 
@@ -453,7 +465,8 @@ The meeting adjourned at 11:30 pm.
 - Implemented a mode provider context for maintaining the user's mode selection across different pages and tabs, ensuring a consistent experience.
 - resolved some issues regarding card infos do display them properly
 - fixed profile page info card to make it more not cluttered
-- created application edit form
+- fixed application edit form
+
 
 ### 2. Next Steps
 
