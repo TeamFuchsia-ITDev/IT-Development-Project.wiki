@@ -390,7 +390,20 @@ The meeting adjourned at 11:30 pm.
 
 
 ### Michael Chua's Updates
-- to be filled up.
+
+#### FrontEnd:
+
+- Added Profile Page
+- Added Applicants page dropdowns 
+- added loading for profile page info
+- added application edit form 
+- made adjustments for cards
+
+
+#### BackEnd:
+
+- added props and interfaces for certain items
+
 
 **Next Meeting:** Scheduled for October 26, 2023, between 1:00 PM to 11:00 PM.
 
@@ -435,7 +448,12 @@ The meeting adjourned at 11:30 pm.
 
 
 #### Michael Chua's Updates
-  - To be filled up
+
+- Fixed some of the code for the dashboard page, improving code maintainability and readability.
+- Implemented a mode provider context for maintaining the user's mode selection across different pages and tabs, ensuring a consistent experience.
+- resolved some issues regarding card infos do display them properly
+- fixed profile page info card to make it more not cluttered
+- created application edit form
 
 ### 2. Next Steps
 
@@ -444,14 +462,15 @@ The meeting adjourned at 11:30 pm.
 - Check the whole project again from start to finish, add necessary validations.
 
 #### Michael Chua's Next Steps
-- to be filled up
+- make UI cleaner 
+- check for bugs and issues regarding all buttons (if there are any buttons the users can spam)
 
 ### 3. Blockers
 
 #### Joseph Angelo Guerra's Blockers
 - Encountered hydration error which is caused by the top level mode provider context
 #### Michael Chua's Blockers
-- to be filled up
+-  Encountered hydration error which me and my team worked on that took us almost 1 day 
 
 ## Summary
 
@@ -460,7 +479,7 @@ The meeting adjourned at 11:30 pm.
 
 
 ### Michael Chua's Updates
-- to be filled up.
+- What i have done this week is quite few, just few front ends and back ends.
 
 **Next Meeting:** Scheduled for October 26, 2023, between 1:00 PM to 11:00 PM.
 
