@@ -6,7 +6,7 @@
 - [October 12, 2023](#october-12-2023)
 - [October 19, 2023](#october-19-2023)
 - [October 26, 2023](#october-26-2023)
-- [November 2, 2023](#November 2, 2023)
+- [November 2, 2023](#November-2-2023)
 
 ---
 
