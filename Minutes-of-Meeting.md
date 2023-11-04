@@ -558,7 +558,7 @@ The meeting adjourned at 11:30 pm.
 ### Michael Chua's Updates
 - 
 
-**Next Meeting:** Scheduled for October 9, 2023, between 1:00 PM to 11:00 PM.
+**Next Meeting:** Scheduled for November 9, 2023, between 1:00 PM to 11:00 PM.
 
 
 ## Next Meeting
