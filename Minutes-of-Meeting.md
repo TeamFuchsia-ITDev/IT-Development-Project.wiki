@@ -6,6 +6,7 @@
 - [October 12, 2023](#october-12-2023)
 - [October 19, 2023](#october-19-2023)
 - [October 26, 2023](#october-26-2023)
+- [November 2, 2023](#November 2, 2023)
 
 ---
 
@@ -504,3 +505,65 @@ Scheduled for November 2, 2023, between 1:00 PM to 11:00 PM.
 ## Adjournment
 The meeting adjourned at 11:30 pm.
 
+
+
+--- 
+
+## November 2, 2023
+
+**Location:** Discord
+
+**Attendees:**  
+- Joseph Angelo Guerra
+- Michael Chua
+
+## Agenda
+1. Updates
+2. Next Steps
+3. Blockers
+
+## Minutes
+
+### 1. Updates
+
+#### Joseph Angelo Guerra's Updates
+- To be Filled Up
+
+#### Michael Chua's Updates
+
+- To be Filled Up
+
+
+### 2. Next Steps
+
+#### Joseph Angelo Guerra's Next Steps
+- To be filled Up
+
+#### Michael Chua's Next Steps
+- To be Filled Up
+
+### 3. Blockers
+
+#### Joseph Angelo Guerra's Blockers
+- 
+#### Michael Chua's Blockers
+-  
+
+## Summary
+
+### Joseph Angelo Guerra's Updates
+- 
+
+
+### Michael Chua's Updates
+- 
+
+**Next Meeting:** Scheduled for October 26, 2023, between 1:00 PM to 11:00 PM.
+
+
+## Next Meeting
+
+Scheduled for November 2, 2023, between 1:00 PM to 11:00 PM.
+
+## Adjournment
+The meeting adjourned at 11:30 pm.
