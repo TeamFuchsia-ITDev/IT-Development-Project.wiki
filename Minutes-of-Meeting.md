@@ -527,7 +527,23 @@ The meeting adjourned at 11:30 pm.
 ### 1. Updates
 
 #### Joseph Angelo Guerra's Updates
-- To be Filled Up
+##### FrontEnd: 
+- Fixed Edit profile button to only appear when the profile being viewed is for the current user in session.
+- Fixed login toast message displaying multiple times and even after logout.
+- Redirected to dashboard instead of profile now upon log in.
+- Added view profile functionality for accepted applicants
+- Added status display on pending applications card, so that user can see if that application has been accepted or not.
+- Fixed bugs with Cancelling a pending or accepted application
+- Fixed bugs with login redirection, specifically the part wherein upon login the user still sees the login page.
+- Fixed bug regarding signout, the user still sees the dashboard page, the proper behaviour should be upon logout the user will be redirected back to 
+  login page or landing page.
+- Added Edit Request functionality
+- Edited Request Card to cater and adjust to edit request functionality
+- Edited dashboard to cater to edit request functionality
+
+##### Backend:
+- Added lapse checker function to check  whether requests with created date time is less than current date it will automatically be marked as "Lapsed"
+- Added edit request API
 
 #### Michael Chua's Updates
 
@@ -537,7 +553,7 @@ The meeting adjourned at 11:30 pm.
 ### 2. Next Steps
 
 #### Joseph Angelo Guerra's Next Steps
-- To be filled Up
+- Finish map and chat functionality
 
 #### Michael Chua's Next Steps
 - To be Filled Up
@@ -545,14 +561,14 @@ The meeting adjourned at 11:30 pm.
 ### 3. Blockers
 
 #### Joseph Angelo Guerra's Blockers
-- 
+- Having a hard time making the map and chat work together, they are both using websocket for their functionality
 #### Michael Chua's Blockers
 -  
 
 ## Summary
 
 ### Joseph Angelo Guerra's Updates
-- 
+- Basically, there were many updates, please just refer back to the updates shared. However, what I want to most point out is all the hardwork involved in making the web socket work and also the deployment. 
 
 
 ### Michael Chua's Updates
