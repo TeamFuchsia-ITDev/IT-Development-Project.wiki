@@ -2,8 +2,17 @@
 
 ## Section 1 
 ### What is the main goal of the project 
+- Connect with people
+- Meet new people 
+- Make your work easier 
 ### Who are the targets users?
+- Generally its for the Elderly (Requester)
+- Freelancers (Companion)
+- Anyone 
 ### How will users benefit from it?
+- Make their task easier
+- Help others
+- Make new friends
 ### High level Overview of the system using data flow diagrams?
 
 ## Section 2
