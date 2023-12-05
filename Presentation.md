@@ -14,6 +14,8 @@
 - Help others
 - Make new friends
 ### High level Overview of the system using data flow diagrams?
+![Data Flow Diagram](https://github.com/TeamFuchsia-ITDev/IT-Development-Project/blob/a762bc8494747926a814740d337cbb3cbbadcb1b/Diagrams/DATAFLOW.png)
+![ERD](https://github.com/TeamFuchsia-ITDev/IT-Development-Project/blob/a762bc8494747926a814740d337cbb3cbbadcb1b/Diagrams/ERD.png)
 
 ## Section 2
 ### App Demo
