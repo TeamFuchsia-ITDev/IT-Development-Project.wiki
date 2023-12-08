@@ -28,6 +28,7 @@
 ## Section 4
 ### Product Specification Document'
 ### Technical Design Probability and Scalability
+![CDN](https://github.com/TeamFuchsia-ITDev/IT-Development-Project/blob/2681e48a456637aea84c1e297572420c7e447be6/Diagrams/Screenshot%202023-12-07%20223804.png)
 
 ## Section 5
 ### What went well?
