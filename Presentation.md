@@ -30,6 +30,9 @@
 ### App Demo
 
 ### Features we would have added but could not and why could not do it?
+- Statistics, meaning users of the platform can see their created requests, cancelled requests same with companions, they can see their cancellations on on going requests. [We are unable to complete this due to lack of time]
+- Other extra features such as when users randomly cancel on ongoing tasks there should be an ability to be able to review these users to prevent users from trolling. 
+- Adding the display of when the account was created, to add another barrier to further filter users who are just trolling or spamming on the system. 
 
 ## Section 3 
 ### Integration tests Demo
@@ -43,13 +46,27 @@
 ## Section 5
 ### What went well?
 - Michael 
-- Angelo
-### What didnt go so well?
+#### Angelo
+- Overall, the project seemed to have went well, especially at the start. 
+- We were able to successfully use TypeScript, NextJS, NextAuth and other 3rd-party technologies such as Mapbox, Google Map API and Websockets without prior experience or knowledge about these technologies. 
+
+### What didn't go so well?
 - Michael
-- Angelo
+#### Angelo
+- There are features that weren't implemented and I wished that we were able to completely finish the project before the term ended.
+- There were a lot of wasted time towards the end that ended up taking a lot of potential for the project. 
 ### What could we have done differently now that you look back
+#### Angelo
+- Better planning, if we knew completely the complete version of the app and a proper diagram for how the app should work we could write the code for the project better thus we could have probably finish the project with all it's features as intended. 
+- Better code writing, a lot of wasted time was because the code wasn't organized
 ### Thank and mention people who have helped
+#### Angelo 
+- I would first and foremost give thanks to my groupmate as this project wouldn't have come into fruition without him. But also, thanks to my family who supported me and gave me time to study and work on the project. Lastly, thanks to George for guiding us throughout this project. 
 ### Suggestions for future developments
+#### Angelo
+- Add integrated pay system for companions who wish to charge for their services. 
+- Enhance the UI and add mobile responsiveness for the entirety of the web app. 
+- Add statistics to enable users to better  market themselves and to help requesters to choose suitable companions. 
 
 ## Section 6
 ### Open Questions
