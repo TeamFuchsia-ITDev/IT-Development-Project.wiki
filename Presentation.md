@@ -45,24 +45,34 @@
 
 ## Section 5
 ### What went well?
-- Michael 
+#### Michael
+- We are able to deliver the MVP of our project as it can be usable now by users who are looking for companions
+- We learned new things, we learned to use Typescript, Tailwind much more efficient.
 #### Angelo
 - Overall, the project seemed to have went well, especially at the start. 
 - We were able to successfully use TypeScript, NextJS, NextAuth and other 3rd-party technologies such as Mapbox, Google Map API and Websockets without prior experience or knowledge about these technologies. 
 
 ### What didn't go so well?
-- Michael
+#### Michael 
+- We did not finish our project through the end of the term because we laid back towards the end, and our progress became slower as the last few weeks goes by
 #### Angelo
 - There are features that weren't implemented and I wished that we were able to completely finish the project before the term ended.
 - There were a lot of wasted time towards the end that ended up taking a lot of potential for the project. 
 ### What could we have done differently now that you look back
+#### Michael
+- throughout the project there is no concrete design and functionalities that we wanted to include. So it would be great to have a talk on what design is best and what functionalities can be useful so that we are able to progress much more faster than we did.
 #### Angelo
 - Better planning, if we knew completely the complete version of the app and a proper diagram for how the app should work we could write the code for the project better thus we could have probably finish the project with all it's features as intended. 
 - Better code writing, a lot of wasted time was because the code wasn't organized
 ### Thank and mention people who have helped
+#### Michael
+- I would like to give thanks to my groupmate who have been there whenever i have certain questions and thank him also for respecting and accepting some of my suggestions throughout the project and also thank you george for also guiding us towards the end of our project.
 #### Angelo 
 - I would first and foremost give thanks to my groupmate as this project wouldn't have come into fruition without him. But also, thanks to my family who supported me and gave me time to study and work on the project. Lastly, thanks to George for guiding us throughout this project. 
 ### Suggestions for future developments
+#### Michael
+- Add Background check uploaded for companions and also for requester to ensure safety of our users
+- Add roles for companions so that requester would know what they are good at.
 #### Angelo
 - Add integrated pay system for companions who wish to charge for their services. 
 - Enhance the UI and add mobile responsiveness for the entirety of the web app. 
